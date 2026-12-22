@@ -1,0 +1,8 @@
+# Use the original data.yaml in the dataset folder, or update path below.
+# Each split pairs images/ with labels/. Label rows contain normalized XY polygons.
+path: ../datasets/RoadDefects-1Seg
+train: ./train/images
+val: ./val/images
+test: ./test/images
+nc: 4
+names: [Crack, Lane, Pothole, Speed_Breaker]
